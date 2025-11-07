@@ -29,6 +29,18 @@ public class Project001 {
         c=a+b;
         System.out.println("Your sum is "  +c);
         
+        if(c>10 && c<20)
+        {
+            System.out.println("Gaurab bhai nahi hai   ");
+        }
+        else if(c>20)
+                {
+                    System.out.println("Gaurab tabbu hai");    
+                }
+        else
+        {
+            System.out.println(" monty with guddu");
+        }
         
         
     }
